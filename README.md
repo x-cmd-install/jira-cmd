@@ -22,6 +22,16 @@ Total: **5,709** lines of code across **25** files in the top 5 languages.
 | Json | 2,524 | 0 | 0 | 2 |
 | Markdown | 0 | 422 | 83 | 2 |
 
+## OpenSSF Scorecard
+
+Overall score: **2 / 10**
+
+Lowest-scoring checks:
+
+- **Code-Review** (0/10) — Found 1/27 approved changesets -- score normalized to 0
+- **Dangerous-Workflow** (-1/10) — no workflows found
+- **Token-Permissions** (-1/10) — No tokens found
+
 ## Source
 
 - **Upstream**: <https://github.com/palashkulsh/jira-cmd>
@@ -39,12 +49,12 @@ Total: **5,709** lines of code across **25** files in the top 5 languages.
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-11 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 90d | 2026-09-11 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last180d | 2026-06-13 | 0 | 0 | 0 | 0 | 0 | 0 |
-| 360d | 2025-12-15 | 0 | 1 | 0 | 1 | 2 | 20 |
-| last720d | 2024-12-20 | 0 | 3 | 0 | 1 | 2 | 28 |
+| 30d | 2026-11-11 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last60d | 2026-10-12 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 90d | 2026-09-12 | 0 | 0 | 0 | 0 | 0 | 0 |
+| last180d | 2026-06-14 | 0 | 0 | 0 | 0 | 0 | 0 |
+| 360d | 2025-12-16 | 0 | 1 | 0 | 1 | 2 | 20 |
+| last720d | 2024-12-21 | 0 | 3 | 0 | 1 | 2 | 28 |
 
 ## Improve this data
 
@@ -55,4 +65,4 @@ Install metadata for jira-cmd lives in the [x-cmd/install](https://github.com/x-
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T14:49:48Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T16:24:22Z._
